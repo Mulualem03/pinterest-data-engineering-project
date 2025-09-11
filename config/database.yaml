@@ -1,0 +1,14 @@
+# Database Configuration
+database:
+  host: localhost
+  port: 5432
+  database: pinterest_data
+  username: pinterest_user
+  password: pinterest_secure_2024
+  
+# Connection Settings
+connection:
+  pool_size: 5
+  max_overflow: 10
+  pool_timeout: 30
+  pool_recycle: 3600

@@ -89,3 +89,33 @@ Mulualem Kahssay (@Mulualem03)
 ## Acknowledgments
 
 This project is part of a data engineering specialization course.
+
+## Milestone 2 Completed ✅ - Database Infrastructure
+
+### Database Setup
+- **PostgreSQL 15**: Successfully installed and configured
+- **Dataset**: 44,616 Pinterest records across three related tables
+- **Tables**: pinterest_data, geolocation_data, user_data
+- **Security**: Credential management with YAML configuration
+
+### Technical Implementation
+- **Database Connector**: Secure connection management with SQLAlchemy
+- **Data Sampling**: Random data retrieval for pipeline simulation
+- **Error Handling**: Comprehensive logging and exception management
+- **Connection Pooling**: Production-ready database performance
+
+### Data Insights
+- **Rich Dataset**: Multiple countries, age demographics, Pinterest categories
+- **Data Quality**: follower_count requires cleaning (M, K suffixes)
+- **Relationships**: All tables linked via 'idx' column
+- **Volume**: 44,616+ records ready for streaming pipeline
+
+### Files Created
+- `config/db_creds.yaml`: Database credentials (gitignored)
+- `src/database/db_connector.py`: Database connection manager
+- `src/database/simple_test.py`: Connection verification
+- `src/database/test_sampling.py`: Data sampling tests
+
+### Next: Milestone 3 - Kafka Setup
+Ready to implement Apache Kafka for real-time data streaming.
+
