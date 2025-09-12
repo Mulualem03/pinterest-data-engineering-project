@@ -119,3 +119,4 @@ This project is part of a data engineering specialization course.
 ### Next: Milestone 3 - Kafka Setup
 Ready to implement Apache Kafka for real-time data streaming.
 
+Repository includes all configuration files and management tools.
