@@ -60,3 +60,8 @@ temp/
 .pytest_cache/
 coverage.xml
 *.cover
+# Kafka Installation Files
+tools/kafka/kafka_2.13-3.6.1.tgz
+tools/kafka/kafka/libs/*.jar
+tools/kafka/kafka/bin/
+tools/kafka/
